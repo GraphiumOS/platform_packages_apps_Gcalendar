@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    AOSP system configuration (/product/etc/sysconfig/) allowing reliable
+    event and reminder notifications.
+-->
+<config>
+    <allow-in-power-save-except-idle package="com.graphium.calendar" />
+</config>

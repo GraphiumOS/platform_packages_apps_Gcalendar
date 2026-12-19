@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="new_event"
+        android:enabled="true"
+        android:icon="@drawable/ic_add"
+        android:shortcutShortLabel="@string/shortcut_add_event_short"
+        android:shortcutLongLabel="@string/shortcut_add_event_long">
+        <intent
+            android:action="com.graphium.calendar.ACTION_QUICK_ADD"
+            android:targetPackage="com.graphium.calendar"
+            android:targetClass="com.graphium.calendar.MainActivity" />
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="today_agenda"
+        android:enabled="true"
+        android:icon="@drawable/ic_calendar"
+        android:shortcutShortLabel="@string/shortcut_agenda_short"
+        android:shortcutLongLabel="@string/shortcut_agenda_long">
+        <intent
+            android:action="com.graphium.calendar.ACTION_OPEN_AGENDA"
+            android:targetPackage="com.graphium.calendar"
+            android:targetClass="com.graphium.calendar.MainActivity" />
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="tasks_habits"
+        android:enabled="true"
+        android:icon="@drawable/ic_tasks"
+        android:shortcutShortLabel="@string/shortcut_tasks_short"
+        android:shortcutLongLabel="@string/shortcut_tasks_long">
+        <intent
+            android:action="com.graphium.calendar.ACTION_OPEN_TASKS"
+            android:targetPackage="com.graphium.calendar"
+            android:targetClass="com.graphium.calendar.MainActivity" />
+    </shortcut>
+</shortcuts>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Default runtime permissions for Graphium Calendar when shipped as the
+    default AOSP Calendar app (/product/etc/default-permissions/).
+-->
+<exceptions>
+    <exception package="com.graphium.calendar">
+        <permission name="android.permission.POST_NOTIFICATIONS" fixed="false" />
+    </exception>
+</exceptions>

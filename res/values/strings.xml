@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calendar</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_tasks">Tasks</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="view_day">Day</string>
+    <string name="view_week">Week</string>
+    <string name="view_month">Month</string>
+    <string name="view_year">Year</string>
+    <string name="view_agenda">Agenda</string>
+
+    <string name="action_new_event">New Event</string>
+    <string name="action_search">Search events</string>
+    <string name="action_today">Jump to today</string>
+    <string name="action_menu">Open navigation drawer</string>
+    <string name="action_join_meeting">Join</string>
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+
+    <string name="shortcut_add_event_short">New Event</string>
+    <string name="shortcut_add_event_long">Create a new calendar event</string>
+    <string name="shortcut_agenda_short">Today</string>
+    <string name="shortcut_agenda_long">Open today\'s agenda</string>
+    <string name="shortcut_tasks_short">Tasks</string>
+    <string name="shortcut_tasks_long">View tasks and habits</string>
+
+    <string name="qs_tile_label">Next Event</string>
+    <string name="widget_description">Shows today\'s upcoming events with quick add</string>
+    <string name="private_event_masked">Private Event</string>
+</resources>

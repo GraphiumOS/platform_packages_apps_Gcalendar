@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Calendar" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/md_dark_primary</item>
+        <item name="colorOnPrimary">@color/md_dark_onPrimary</item>
+        <item name="colorPrimaryContainer">@color/md_dark_primaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/md_dark_onPrimaryContainer</item>
+        <item name="android:colorBackground">@color/md_dark_background</item>
+        <item name="colorSurface">@color/md_dark_surface</item>
+        <item name="colorSurfaceContainer">@color/md_dark_surfaceContainer</item>
+        <item name="colorOnSurface">@color/md_dark_onSurface</item>
+        <item name="colorOnSurfaceVariant">@color/md_dark_onSurfaceVariant</item>
+        <item name="colorOutlineVariant">@color/md_dark_outlineVariant</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/md_dark_surfaceContainer</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">false</item>
+        <item name="android:enforceNavigationBarContrast" tools:targetApi="q">false</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.Calendar.BottomSheetDialog</item>
+    </style>
+</resources>

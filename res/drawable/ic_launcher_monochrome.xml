@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.92"
+        android:scaleY="0.92">
+        <!-- Top Binding Pins -->
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M42,27L42,27c1.38,0 2.5,1.12 2.5,2.5v4.5h-5v-4.5C39.5,28.12 40.62,27 42,27z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M66,27L66,27c1.38,0 2.5,1.12 2.5,2.5v4.5h-5v-4.5C63.5,28.12 64.62,27 66,27z" />
+        <!-- Outer Calendar Frame with Cutout Inner Window -->
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:fillType="evenOdd"
+            android:pathData="M37,33h34c4.42,0 8,3.58 8,8v31c0,4.42 -3.58,8 -8,8H37c-4.42,0 -8,-3.58 -8,-8V41C29,36.58 32.58,33 37,33z M38,47h32c2.21,0 4,1.79 4,4v20c0,2.21 -1.79,4 -4,4H38c-2.21,0 -4,-1.79 -4,-4V51C34,48.79 35.79,47 38,47z" />
+        <!-- Inner Date Grid Tiles -->
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M40.5,52h3c1.1,0 2,0.9 2,2v3c0,1.1 -0.9,2 -2,2h-3c-1.1,0 -2,-0.9 -2,-2v-3C38.5,52.9 39.4,52 40.5,52z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M52.5,52h3c1.1,0 2,0.9 2,2v3c0,1.1 -0.9,2 -2,2h-3c-1.1,0 -2,-0.9 -2,-2v-3C50.5,52.9 51.4,52 52.5,52z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M64.5,52h3c1.1,0 2,0.9 2,2v3c0,1.1 -0.9,2 -2,2h-3c-1.1,0 -2,-0.9 -2,-2v-3C62.5,52.9 63.4,52 64.5,52z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M40.5,63h3c1.1,0 2,0.9 2,2v3c0,1.1 -0.9,2 -2,2h-3c-1.1,0 -2,-0.9 -2,-2v-3C38.5,63.9 39.4,63 40.5,63z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M52.5,63h3c1.1,0 2,0.9 2,2v3c0,1.1 -0.9,2 -2,2h-3c-1.1,0 -2,-0.9 -2,-2v-3C50.5,63.9 51.4,63 52.5,63z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M64.5,63h3c1.1,0 2,0.9 2,2v3c0,1.1 -0.9,2 -2,2h-3c-1.1,0 -2,-0.9 -2,-2v-3C62.5,63.9 63.4,63 64.5,63z" />
+    </group>
+</vector>
